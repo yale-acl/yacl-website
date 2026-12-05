@@ -12,6 +12,8 @@ To view past talks, check our <a href="{{ site.youtube_archive }}" target="_blan
 <div class="seminar-full-list">
   {% for talk in site.data.seminars.upcoming %}
     {% include seminar-card.html talk=talk past=false %}
+  {% else %}
+    {% include seminar-placeholder.html %}
   {% endfor %}
 </div>
 

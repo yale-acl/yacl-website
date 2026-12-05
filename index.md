@@ -94,10 +94,12 @@ title: Home
       {% assign upcoming = site.data.seminars.upcoming | slice: 0, 3 %}
       {% for talk in upcoming %}
       {% include seminar-card.html talk=talk past=false %}
+      {% else %}
+      {% include seminar-placeholder.html %}
       {% endfor %}
     </div>
 
-    <a class="d-inline-block mt-2" href="/seminar/">View more upcoming talks &rarr;</a>
+    <a class="d-inline-block mt-2" href="/seminar/">{% if upcoming.size > 0 %}View more upcoming talks{% else %}Browse past talks{% endif %} &rarr;</a>
   </div>
 </section>
 
