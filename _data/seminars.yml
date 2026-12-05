@@ -1,12 +1,11 @@
 # Synced from https://sites.google.com/view/yacl/seminar on 2026-04-03
-upcoming:
+upcoming: []
+past:
   - date: "2026-12-04"
-    time: "10:30 am - 11:30 am ET"
-    location: "AKW 200"
     speaker: "Samuel Breckenridge and Dani Vilardell"
     affiliation: "Cornell Tech"
     title: "Inalienable Human-in-the-Loop"
-    livestream_url: "https://yale.zoom.us/j/99399803943"
+    video_url: "https://youtu.be/pjosdRjyj5M"
     abstract: >-
       Human oversight of AI agents is often exercised by a human in the loop (HITL) who approves critical actions, yet such guardrails are meaningful only if the agent cannot bypass them. We demonstrate in three settings (agentic wallets, browser agents, and coding agents) that these protections are too weak: a prompt-injected agent can often bypass them without human authorization. We introduce inalienable human-in-the-loop (I-HITL), which ensures that an agent can act only with explicit human approval, even when it has compromised the human’s platform or the human tries to delegate approval to it. We present Countersign, an I-HITL system that strengthens existing HITL gates and runs on off-the-shelf mobile phones and hardware wallets.
     bio: >-
@@ -16,7 +15,6 @@ upcoming:
         url: "https://arxiv.org/abs/2610.35835"
       - title: "Humans in the Loop: Inside IC3’s Security Research on AI Agents (podcast)"
         url: "https://youtu.be/JPOQIwQH6Mk"
-past:
   - date: "2026-11-20"
     speaker: "Wenjie Qu"
     photo: /assets/images/speakers/wenjie-qu.jpg

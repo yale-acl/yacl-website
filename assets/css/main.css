@@ -319,6 +319,8 @@ a.avatar:hover { transform: translateY(-2px); }
 .seminar-entry-past[open] { --bs-card-border-color: var(--yacl-border-lift); box-shadow: var(--yacl-shadow-lift); }
 
 .seminar-entry-summary { padding: 1.15rem 1.3rem; transition: background-color .15s ease; }
+.seminar-placeholder .card-body { padding: 1.15rem 1.3rem; }
+.seminar-placeholder-icon { font-size: 1.6rem; }
 .seminar-entry-summary:hover { background: color-mix(in srgb, var(--yacl-surface), transparent 48%); }
 
 .seminar-entry-body { background: var(--yacl-surface-raised); }

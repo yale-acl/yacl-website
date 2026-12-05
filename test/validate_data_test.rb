@@ -64,7 +64,7 @@ invalid('missing navigation URL', 'nav.yml', /missing required properties: url/)
   mutate(path) { |d| d[0].delete('url') }
 end
 invalid('malformed seminar link', 'seminars.yml', /links/) do |path|
-  mutate(path) { |d| d['upcoming'][0]['links'] = [{'title' => 'Missing URL'}] }
+  mutate(path) { |d| d['past'][0]['links'] = [{'title' => 'Missing URL'}] }
 end
 invalid('duplicate YAML key', 'nav.yml', /duplicate key "title"/) do |path|
   File.write(path, "- title: First\n  title: Second\n  url: /\n")
